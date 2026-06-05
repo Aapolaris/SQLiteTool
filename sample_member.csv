@@ -1,0 +1,7 @@
+date,order_id,member_id,product,quantity,amount
+2026-06-01,M001,MB1001,Notebook,1,88.00
+2026-06-01,M001,MB1001,Notebook,1,88.00
+
+2026-06-02,M002,MB1002,Pen,2,¥10.50
+2026-06-03,M003,,Bag,1,99.00
+2026-06-04,M004,MB1004,Cup,0,16.00
